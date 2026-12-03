@@ -1,5 +1,4 @@
 
-  
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -9,7 +8,7 @@
 <title>全国鉄道運行情報</title>
 
 <style>
-:root{
+:root {
   --navy:#14283d;
   --navy2:#294b68;
   --bg:#f2f5f8;
@@ -21,154 +20,331 @@
   --yellow:#b87918;
   --red:#c43b46;
 }
-*{box-sizing:border-box}
-body{
-  margin:0;background:var(--bg);color:var(--text);
-  font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue","Noto Sans JP",sans-serif;
+* { box-sizing:border-box; }
+body {
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,
+    "Helvetica Neue","Noto Sans JP",sans-serif;
 }
-header{
-  background:var(--navy);color:white;padding:15px 5%;
-  display:flex;align-items:center;justify-content:space-between;
-  position:sticky;top:0;z-index:5;box-shadow:0 3px 12px #0002;
+header {
+  background:var(--navy);
+  color:white;
+  padding:14px 5%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  position:sticky;
+  top:0;
+  z-index:5;
+  box-shadow:0 3px 12px #0002;
 }
-.brand{display:flex;align-items:center;gap:12px}
-.logo{
-  width:40px;height:40px;border:1px solid #8299ad;
-  border-radius:9px;display:grid;place-items:center;
-  font-weight:900;font-size:20px;
+.brand {
+  display:flex;
+  align-items:center;
+  gap:12px;
 }
-.brand h1{font-size:16px;margin:0}
-.brand small{font-size:9px;color:#bdcbd8;letter-spacing:1px}
-button,input,select{font:inherit}
-button{cursor:pointer}
-.refresh{
-  background:#294761;color:white;border:1px solid #688198;
-  border-radius:8px;padding:9px 13px;
+.logo {
+  width:40px;
+  height:40px;
+  border:1px solid #8299ad;
+  border-radius:9px;
+  display:grid;
+  place-items:center;
+  font-weight:900;
+  font-size:20px;
 }
-.refresh:disabled{opacity:.6;cursor:wait}
-main{max-width:1150px;margin:auto;padding:25px 16px 60px}
-.hero{
+.brand h1 {
+  font-size:16px;
+  margin:0;
+}
+.brand small {
+  font-size:9px;
+  color:#bdcbd8;
+  letter-spacing:1px;
+}
+button,input,select { font:inherit; }
+button { cursor:pointer; }
+.refresh {
+  background:#294761;
+  color:white;
+  border:1px solid #688198;
+  border-radius:8px;
+  padding:9px 13px;
+}
+.refresh:disabled { opacity:.6; }
+main {
+  max-width:1150px;
+  margin:auto;
+  padding:25px 16px 60px;
+}
+.hero {
   background:linear-gradient(120deg,#14283d,#294b68);
-  color:white;padding:26px;border-radius:15px;margin-bottom:18px;
+  color:white;
+  padding:26px;
+  border-radius:15px;
+  margin-bottom:18px;
 }
-.hero .eyebrow{font-size:10px;letter-spacing:2px;color:#b6c9da}
-.hero h2{font-size:27px;margin:8px 0}
-.hero p{font-size:12px;color:#d2dce5;line-height:1.8}
-.updated{font-size:11px;color:#c4d2df}
-.stats{
-  display:grid;grid-template-columns:repeat(4,1fr);
-  gap:10px;margin-bottom:16px;
+.eyebrow {
+  font-size:10px;
+  letter-spacing:2px;
+  color:#b6c9da;
 }
-.stat{
-  background:white;border:1px solid var(--line);
-  border-radius:11px;padding:15px;
+.hero h2 {
+  font-size:27px;
+  margin:8px 0;
 }
-.stat span{font-size:11px;color:var(--muted)}
-.stat strong{display:block;font-size:25px;margin-top:5px;color:var(--navy)}
-.stat .yellow{color:var(--yellow)}
-.stat .red{color:var(--red)}
-.notice{
-  background:#e8f0f6;border:1px solid #d2e0eb;
-  border-radius:9px;padding:12px 14px;
-  font-size:11px;line-height:1.8;margin-bottom:20px;
+.hero p {
+  font-size:12px;
+  color:#d2dce5;
+  line-height:1.8;
 }
-.notice strong{display:block;color:var(--navy)}
-.toolbar{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:22px}
-.search{
-  flex:1;min-width:180px;background:white;border:1px solid var(--line);
-  border-radius:9px;padding:11px 13px;outline:none;
+.updated {
+  font-size:11px;
+  color:#c4d2df;
 }
-.search:focus{border-color:#6e91ad}
-select{
-  background:white;border:1px solid var(--line);
-  border-radius:9px;padding:10px;max-width:200px;
+.stats {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:10px;
+  margin-bottom:16px;
 }
-.section-title{
-  display:flex;align-items:end;justify-content:space-between;
-  gap:10px;margin-bottom:12px;
+.stat {
+  background:white;
+  border:1px solid var(--line);
+  border-radius:11px;
+  padding:15px;
 }
-.section-title h2{font-size:19px;color:var(--navy);margin:0}
-.section-title p{font-size:11px;color:var(--muted);margin:4px 0}
-.count{font-size:11px;color:var(--muted)}
-.routes{
-  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+.stat span {
+  font-size:11px;
+  color:var(--muted);
+}
+.stat strong {
+  display:block;
+  font-size:25px;
+  margin-top:5px;
+  color:var(--navy);
+}
+.yellow { color:var(--yellow)!important; }
+.red { color:var(--red)!important; }
+.notice {
+  background:#e8f0f6;
+  border:1px solid #d2e0eb;
+  border-radius:9px;
+  padding:12px 14px;
+  font-size:11px;
+  line-height:1.8;
+  margin-bottom:20px;
+}
+.notice strong {
+  display:block;
+  color:var(--navy);
+}
+.toolbar {
+  display:flex;
+  gap:9px;
+  flex-wrap:wrap;
+  margin-bottom:22px;
+}
+.search {
+  flex:1;
+  min-width:180px;
+  background:white;
+  border:1px solid var(--line);
+  border-radius:9px;
+  padding:11px 13px;
+  outline:none;
+}
+.search:focus { border-color:#6e91ad; }
+select {
+  background:white;
+  border:1px solid var(--line);
+  border-radius:9px;
+  padding:10px;
+  max-width:200px;
+}
+.section-title {
+  display:flex;
+  align-items:end;
+  justify-content:space-between;
+  gap:10px;
+  margin-bottom:12px;
+}
+.section-title h2 {
+  font-size:19px;
+  color:var(--navy);
+  margin:0;
+}
+.section-title p {
+  font-size:11px;
+  color:var(--muted);
+  margin:4px 0;
+}
+.count {
+  font-size:11px;
+  color:var(--muted);
+}
+.routes {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
   gap:10px;
 }
-.route{
-  background:white;border:1px solid var(--line);
-  border-radius:11px;padding:15px;
-  display:flex;align-items:center;justify-content:space-between;
-  gap:10px;min-width:0;
+.route {
+  background:white;
+  border:1px solid var(--line);
+  border-radius:11px;
+  padding:15px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  min-width:0;
 }
-.route.clickable{cursor:pointer;transition:.15s}
-.route.clickable:hover{border-color:#8ba3b8;transform:translateY(-1px)}
-.route-name{font-size:14px;font-weight:700;overflow-wrap:anywhere}
-.route-company{font-size:10px;color:var(--muted);margin-top:5px}
-.route-right{display:flex;flex-direction:column;align-items:end;gap:6px}
-.badge{
-  border-radius:30px;padding:5px 9px;
-  font-size:10px;font-weight:700;white-space:nowrap;
+.clickable {
+  cursor:pointer;
+  transition:.15s;
 }
-.normal{background:#e3f4eb;color:var(--green)}
-.delay{background:#fff1d5;color:var(--yellow)}
-.suspended{background:#fde8e9;color:var(--red)}
-.unknown{background:#edf1f5;color:#66788a}
-.loading,.empty{
-  background:white;border:1px dashed #cbd5df;
-  border-radius:10px;padding:30px;text-align:center;
-  color:var(--muted);font-size:13px;grid-column:1/-1;
+.clickable:hover {
+  border-color:#8ba3b8;
+  transform:translateY(-1px);
 }
-.history{
-  margin-top:35px;background:white;border:1px solid var(--line);
-  border-radius:11px;padding:15px;
+.route-name {
+  font-size:14px;
+  font-weight:700;
+  overflow-wrap:anywhere;
 }
-.history h2{font-size:17px;color:var(--navy);margin:0 0 10px}
-.history-item{
-  border-top:1px solid var(--line);padding:11px 0;
-  font-size:11px;line-height:1.7;
+.route-company {
+  font-size:10px;
+  color:var(--muted);
+  margin-top:5px;
 }
-.history-time{color:var(--muted);margin-right:10px}
-.modal{
-  position:fixed;inset:0;z-index:20;
-  display:grid;place-items:center;padding:15px;
+.route-right {
+  display:flex;
+  flex-direction:column;
+  align-items:end;
+  gap:6px;
 }
-.backdrop{position:absolute;inset:0;background:#081725aa}
-.modal-card{
-  position:relative;background:white;border-radius:15px;
-  padding:23px;width:min(100%,550px);max-height:85vh;overflow:auto;
+.badge {
+  border-radius:30px;
+  padding:5px 9px;
+  font-size:10px;
+  font-weight:700;
+  white-space:nowrap;
 }
-.close{
-  position:absolute;right:14px;top:10px;
-  border:0;background:none;font-size:26px;color:#718096;
+.normal { background:#e3f4eb;color:var(--green); }
+.delay { background:#fff1d5;color:var(--yellow); }
+.suspended { background:#fde8e9;color:var(--red); }
+.unknown { background:#edf1f5;color:#66788a; }
+.loading,.empty {
+  background:white;
+  border:1px dashed #cbd5df;
+  border-radius:10px;
+  padding:30px;
+  text-align:center;
+  color:var(--muted);
+  font-size:13px;
+  grid-column:1/-1;
 }
-.modal-card h2{color:var(--navy);font-size:22px;margin:0 35px 16px 0}
-.detail-row{
-  display:grid;grid-template-columns:105px 1fr;
-  gap:10px;padding:11px 0;border-top:1px solid var(--line);
-  font-size:12px;line-height:1.6;
-}
-.detail-label{color:var(--muted)}
-.station-list{margin-top:15px}
-.station-list h3{font-size:14px;color:var(--navy)}
-.station{
-  padding:9px 0;border-bottom:1px solid var(--line);
+.station {
+  padding:9px 0;
+  border-bottom:1px solid var(--line);
   font-size:12px;
 }
-.hidden{display:none!important}
-footer{
-  background:var(--navy);color:#c3d0dc;
-  padding:20px;text-align:center;font-size:10px;line-height:2;
+.station-list {
+  margin-top:15px;
 }
-@media(max-width:650px){
-  header{padding:12px}
-  .brand h1{font-size:13px}
-  .brand small{font-size:8px}
-  main{padding:17px 12px 45px}
-  .stats{grid-template-columns:repeat(2,1fr)}
-  .routes{grid-template-columns:1fr}
-  .toolbar>*{max-width:none;flex:1}
-  .search{flex-basis:100%}
-  .hero h2{font-size:23px}
+.station-list h3 {
+  font-size:14px;
+  color:var(--navy);
+}
+.history {
+  margin-top:35px;
+  background:white;
+  border:1px solid var(--line);
+  border-radius:11px;
+  padding:15px;
+}
+.history h2 {
+  font-size:17px;
+  color:var(--navy);
+  margin:0 0 10px;
+}
+.history-item {
+  border-top:1px solid var(--line);
+  padding:11px 0;
+  font-size:11px;
+  line-height:1.7;
+}
+.history-time {
+  color:var(--muted);
+  margin-right:10px;
+}
+.modal {
+  position:fixed;
+  inset:0;
+  z-index:20;
+  display:grid;
+  place-items:center;
+  padding:15px;
+}
+.hidden { display:none!important; }
+.backdrop {
+  position:absolute;
+  inset:0;
+  background:#081725aa;
+}
+.modal-card {
+  position:relative;
+  background:white;
+  border-radius:15px;
+  padding:23px;
+  width:min(100%,550px);
+  max-height:85vh;
+  overflow:auto;
+}
+.close {
+  position:absolute;
+  right:14px;
+  top:10px;
+  border:0;
+  background:none;
+  font-size:26px;
+  color:#718096;
+}
+.modal-card h2 {
+  color:var(--navy);
+  font-size:22px;
+  margin:0 35px 16px 0;
+}
+.detail-row {
+  display:grid;
+  grid-template-columns:105px 1fr;
+  gap:10px;
+  padding:11px 0;
+  border-top:1px solid var(--line);
+  font-size:12px;
+  line-height:1.6;
+}
+.detail-label { color:var(--muted); }
+footer {
+  background:var(--navy);
+  color:#c3d0dc;
+  padding:20px;
+  text-align:center;
+  font-size:10px;
+  line-height:2;
+}
+@media(max-width:650px) {
+  header { padding:12px; }
+  .brand h1 { font-size:13px; }
+  .brand small { font-size:8px; }
+  main { padding:17px 12px 45px; }
+  .stats { grid-template-columns:repeat(2,1fr); }
+  .routes { grid-template-columns:1fr; }
+  .toolbar>* { max-width:none;flex:1; }
+  .search { flex-basis:100%; }
+  .hero h2 { font-size:23px; }
 }
 </style>
 </head>
@@ -220,8 +396,8 @@ footer{
 <div class="notice">
   <strong>運行情報について</strong>
   駅・路線データはTERARENの公開APIから取得しています。
-  現在、リアルタイムの運行情報データは接続されていません。
-  そのため、運行状況は「情報未取得」と表示します。
+  リアルタイム運行情報は現在未接続です。
+  運行状況は「情報未取得」と表示します。
 </div>
 
 <section class="toolbar">
@@ -266,7 +442,6 @@ footer{
     </div>
     <span class="count" id="stationCount"></span>
   </div>
-
   <div class="routes" id="stationResults">
     <div class="empty">駅名を入力すると検索できます。</div>
   </div>
@@ -280,7 +455,6 @@ footer{
     </div>
     <span class="count" id="resultCount">読み込み中</span>
   </div>
-
   <div class="routes" id="routes">
     <div class="loading">全国の路線情報を取得しています…</div>
   </div>
@@ -313,9 +487,7 @@ footer{
 <script>
 "use strict";
 
-/* ==========================================
-   設定
-========================================== */
+/* 設定 */
 
 const LINE_API =
   "https://train.teraren.com/lines.json";
@@ -326,17 +498,12 @@ const STATION_SEARCH_API =
 const AUTO_REFRESH = 5 * 60 * 1000;
 const MAX_HISTORY = 100;
 
-/* ==========================================
-   データ
-========================================== */
-
 let allLines = [];
-let allStatuses = [];
 let historyData = [];
-
 let stationSearchTimer = null;
 let stationSearchRequest = 0;
 let updating = false;
+let detailRequest = 0;
 
 const $ = id => document.getElementById(id);
 
@@ -349,21 +516,30 @@ const statusNames = {
 
 const prefectureRegions = {
   "北海道":"北海道",
-  "青森県":"東北","岩手県":"東北","宮城県":"東北",
-  "秋田県":"東北","山形県":"東北","福島県":"東北",
-  "茨城県":"関東","栃木県":"関東","群馬県":"関東",
-  "埼玉県":"関東","千葉県":"関東","東京都":"関東",
+  "青森県":"東北","岩手県":"東北",
+  "宮城県":"東北","秋田県":"東北",
+  "山形県":"東北","福島県":"東北",
+  "茨城県":"関東","栃木県":"関東",
+  "群馬県":"関東","埼玉県":"関東",
+  "千葉県":"関東","東京都":"関東",
   "神奈川県":"関東",
-  "新潟県":"甲信越","山梨県":"甲信越","長野県":"甲信越",
-  "岐阜県":"東海","静岡県":"東海","愛知県":"東海","三重県":"東海",
-  "富山県":"北陸","石川県":"北陸","福井県":"北陸",
-  "滋賀県":"近畿","京都府":"近畿","大阪府":"近畿",
-  "兵庫県":"近畿","奈良県":"近畿","和歌山県":"近畿",
-  "鳥取県":"中国","島根県":"中国","岡山県":"中国",
-  "広島県":"中国","山口県":"中国",
-  "徳島県":"四国","香川県":"四国","愛媛県":"四国","高知県":"四国",
-  "福岡県":"九州","佐賀県":"九州","長崎県":"九州",
-  "熊本県":"九州","大分県":"九州","宮崎県":"九州",
+  "新潟県":"甲信越","山梨県":"甲信越",
+  "長野県":"甲信越",
+  "岐阜県":"東海","静岡県":"東海",
+  "愛知県":"東海","三重県":"東海",
+  "富山県":"北陸","石川県":"北陸",
+  "福井県":"北陸",
+  "滋賀県":"近畿","京都府":"近畿",
+  "大阪府":"近畿","兵庫県":"近畿",
+  "奈良県":"近畿","和歌山県":"近畿",
+  "鳥取県":"中国","島根県":"中国",
+  "岡山県":"中国","広島県":"中国",
+  "山口県":"中国",
+  "徳島県":"四国","香川県":"四国",
+  "愛媛県":"四国","高知県":"四国",
+  "福岡県":"九州","佐賀県":"九州",
+  "長崎県":"九州","熊本県":"九州",
+  "大分県":"九州","宮崎県":"九州",
   "鹿児島県":"九州","沖縄県":"沖縄"
 };
 
@@ -392,7 +568,9 @@ function escapeHTML(value) {
 }
 
 async function getJSON(url) {
-  const response = await fetch(url, {cache:"no-store"});
+  const response = await fetch(url, {
+    cache:"no-store"
+  });
 
   if (!response.ok) {
     throw new Error("通信エラー：" + response.status);
@@ -401,43 +579,28 @@ async function getJSON(url) {
   return await response.json();
 }
 
-/* ==========================================
-   路線データ取得
-========================================== */
+/* 路線データ */
 
-function normalizeLine(item, index) {
-  // TERARENの路線コード line_cd を優先して使用
-  const id = String(getValue(
-    item,
-    ["line_cd","id","line_id","code"],
-    "line-" + index
-  ));
-
-  const name = String(getValue(
-    item,
-    ["line_name","name"],
-    "名称不明"
-  ));
-
-  const company = String(getValue(
-    item,
-    ["company_name","operator_name","company","operator"],
-    "事業者情報なし"
-  ));
-
-  const prefecture = String(getValue(
-    item,
-    ["prefecture","prefecture_name"],
-    ""
-  ));
-
+function normalizeLine(item,index) {
   return {
-    id,
-    name,
-    company,
-    prefecture,
-    region:getRegion(prefecture),
-    raw:item
+    id:String(getValue(
+      item,["line_cd","id","line_id","code"],
+      "line-"+index
+    )),
+    name:String(getValue(
+      item,["line_name","name"],"名称不明"
+    )),
+    company:String(getValue(
+      item,
+      ["company_name","operator_name","company","operator"],
+      "事業者情報なし"
+    )),
+    prefecture:String(getValue(
+      item,["prefecture","prefecture_name"],""
+    )),
+    region:getRegion(getValue(
+      item,["prefecture","prefecture_name"],""
+    ))
   };
 }
 
@@ -448,41 +611,25 @@ async function loadLines() {
     ? data
     : (data.items || data.lines || []);
 
-  if (!Array.isArray(list) || list.length === 0) {
+  if (!Array.isArray(list) || !list.length) {
     throw new Error("路線データが空です");
   }
 
   allLines = list.map(normalizeLine);
 }
 
-/* ==========================================
-   運行情報
-========================================== */
+/* 運行情報 */
 
-// 現在はリアルタイム運行情報API未接続。
-// 誤って平常と判定しないよう、すべて情報未取得にする。
-
-async function loadStatuses() {
-  allStatuses = [];
-}
-
-function getStatus(line) {
-  return allStatuses.find(item =>
-    (item.lineId && item.lineId === line.id) ||
-    (item.lineName && item.lineName === line.name)
-  ) || {
+function getStatus() {
+  return {
     status:"unknown",
-    delay:"",
+    message:"リアルタイム運行情報は現在未接続です。",
     cause:"情報なし",
-    section:"情報なし",
-    message:"この路線の運行情報は取得できていません。",
-    updated:""
+    section:"情報なし"
   };
 }
 
-/* ==========================================
-   履歴
-========================================== */
+/* 履歴 */
 
 function loadHistory() {
   try {
@@ -504,26 +651,19 @@ function saveHistory() {
       "railwayHistory",
       JSON.stringify(historyData.slice(0,MAX_HISTORY))
     );
-  } catch (error) {
+  } catch(error) {
     console.warn("履歴保存エラー",error);
   }
 }
 
-function recordChanges() {
-  // 運行情報API接続後に履歴記録を有効化する。
-  renderHistory();
-}
-
 function renderHistory() {
-  const area = $("history");
-
   if (!historyData.length) {
-    area.innerHTML =
-      '<p class="count">まだ運行情報の履歴はありません。運行情報API接続後に記録されます。</p>';
+    $("history").innerHTML =
+      '<p class="count">運行情報の履歴はまだありません。</p>';
     return;
   }
 
-  area.innerHTML = historyData.map(item => `
+  $("history").innerHTML = historyData.map(item => `
     <div class="history-item">
       <span class="history-time">${escapeHTML(item.time)}</span>
       ${escapeHTML(item.message)}
@@ -531,38 +671,18 @@ function renderHistory() {
   `).join("");
 }
 
-/* ==========================================
-   統計
-========================================== */
+/* 統計 */
 
 function renderStats() {
-  const counts = {
-    normal:0,
-    delay:0,
-    suspended:0,
-    unknown:0
-  };
-
-  allLines.forEach(line => {
-    counts[getStatus(line).status]++;
-  });
-
   $("total").textContent =
     allLines.length.toLocaleString("ja-JP");
 
-  $("normalCount").textContent =
-    counts.normal.toLocaleString("ja-JP");
-
-  $("delayCount").textContent =
-    counts.delay.toLocaleString("ja-JP");
-
-  $("suspendCount").textContent =
-    counts.suspended.toLocaleString("ja-JP");
+  $("normalCount").textContent = "—";
+  $("delayCount").textContent = "—";
+  $("suspendCount").textContent = "—";
 }
 
-/* ==========================================
-   路線検索・一覧
-========================================== */
+/* 路線一覧 */
 
 function renderRoutes() {
   const query = $("search").value.trim().toLowerCase();
@@ -570,24 +690,21 @@ function renderRoutes() {
   const filter = $("status").value;
 
   const filtered = allLines.filter(line => {
-    const status = getStatus(line).status;
-
     const matchesText =
-      (line.name + " " + line.company)
-        .toLowerCase()
-        .includes(query);
+      (line.name+" "+line.company)
+        .toLowerCase().includes(query);
 
     const matchesRegion =
       !region || line.region === region;
 
     const matchesStatus =
-      !filter || status === filter;
+      !filter || filter === "unknown";
 
     return matchesText && matchesRegion && matchesStatus;
   });
 
   $("resultCount").textContent =
-    filtered.length.toLocaleString("ja-JP") + " 件";
+    filtered.length.toLocaleString("ja-JP")+" 件";
 
   if (!filtered.length) {
     $("routes").innerHTML =
@@ -595,46 +712,36 @@ function renderRoutes() {
     return;
   }
 
-  $("routes").innerHTML = filtered.map(line => {
-    const status = getStatus(line);
-
-    return `
-      <article class="route clickable"
-        data-id="${escapeHTML(line.id)}">
-
-        <div>
-          <div class="route-name">
-            ${escapeHTML(line.name)}
-          </div>
-          <div class="route-company">
-            ${escapeHTML(line.company)}
-            ・${escapeHTML(line.region)}
-          </div>
+  $("routes").innerHTML = filtered.map(line => `
+    <article class="route clickable"
+      data-id="${escapeHTML(line.id)}">
+      <div>
+        <div class="route-name">
+          ${escapeHTML(line.name)}
         </div>
-
-        <div class="route-right">
-          <span class="badge ${status.status}">
-            ${statusNames[status.status]}
-          </span>
+        <div class="route-company">
+          ${escapeHTML(line.company)}
+          ・${escapeHTML(line.region)}
         </div>
-      </article>
-    `;
-  }).join("");
+      </div>
+      <div class="route-right">
+        <span class="badge unknown">情報未取得</span>
+      </div>
+    </article>
+  `).join("");
 
-  document.querySelectorAll(".route[data-id]").forEach(card => {
-    card.addEventListener("click",() => {
-      showDetails(card.dataset.id);
+  document.querySelectorAll(".route[data-id]")
+    .forEach(card => {
+      card.addEventListener("click",() => {
+        showDetails(card.dataset.id);
+      });
     });
-  });
 }
 
-/* ==========================================
-   駅名検索
-========================================== */
+/* 駅名検索 */
 
 async function searchStations(keyword) {
   const url = new URL(STATION_SEARCH_API);
-
   url.searchParams.set("name",keyword);
 
   const data = await getJSON(url.toString());
@@ -648,7 +755,7 @@ async function searchStations(keyword) {
 
 function renderStationResults(list) {
   $("stationCount").textContent =
-    list.length.toLocaleString("ja-JP") + " 件";
+    list.length.toLocaleString("ja-JP")+" 件";
 
   if (!list.length) {
     $("stationResults").innerHTML =
@@ -658,39 +765,37 @@ function renderStationResults(list) {
 
   $("stationResults").innerHTML = list.map(station => {
     const name = getValue(
-      station,
-      ["station_name","name"],
-      "名称不明"
+      station,["station_name","name"],"名称不明"
     );
 
-    const lineName = getValue(
-      station,
-      ["line_name"],
-      "路線情報なし"
+    const prefecture = getValue(
+      station,["prefecture"],"地域情報なし"
     );
 
-    const company = getValue(
-      station,
-      ["company_name","operator_name"],
-      ""
-    );
+    const lines = Array.isArray(station.lines)
+      ? station.lines
+      : [];
 
-    const lineId = String(getValue(
-      station,
-      ["line_cd","line_id","lineId"],
-      ""
-    ));
+    const lineHTML = lines.length
+      ? lines.map(line => {
+          const lineName =
+            typeof line === "string"
+              ? line
+              : getValue(line,["name"],"路線情報なし");
 
-    const stationCode = String(getValue(
-      station,
-      ["station_cd","station_id"],
-      ""
-    ));
+          const operator =
+            typeof line === "object"
+              ? getValue(line,["operator"],"")
+              : "";
 
-    const relatedLine = allLines.find(line =>
-      (lineId && line.id === lineId) ||
-      (lineName && line.name === lineName)
-    );
+          return `
+            <div class="station">
+              ${escapeHTML(lineName)}
+              ${operator ? "・"+escapeHTML(operator) : ""}
+            </div>
+          `;
+        }).join("")
+      : '<div class="station">路線情報なし</div>';
 
     return `
       <article class="route">
@@ -699,29 +804,14 @@ function renderStationResults(list) {
             ${escapeHTML(name)}駅
           </div>
           <div class="route-company">
-            ${escapeHTML(lineName)}
-            ${company ? "・" + escapeHTML(company) : ""}
+            ${escapeHTML(prefecture)}
           </div>
+          ${lineHTML}
         </div>
-
-        ${
-          relatedLine
-          ? `<button class="refresh"
-               data-station-line-id="${escapeHTML(relatedLine.id)}">
-               路線詳細
-             </button>`
-          : `<span class="badge unknown">駅情報</span>`
-        }
+        <span class="badge unknown">駅情報</span>
       </article>
     `;
   }).join("");
-
-  document.querySelectorAll("[data-station-line-id]")
-    .forEach(button => {
-      button.addEventListener("click",() => {
-        showDetails(button.dataset.stationLineId);
-      });
-    });
 }
 
 async function handleStationSearch(keyword) {
@@ -740,29 +830,25 @@ async function handleStationSearch(keyword) {
   try {
     const results = await searchStations(keyword);
 
-    // 古い検索結果で新しい検索結果を上書きしない
     if (requestId !== stationSearchRequest) return;
 
     renderStationResults(results);
-
-  } catch (error) {
+  } catch(error) {
     if (requestId !== stationSearchRequest) return;
 
-    $("stationCount").textContent = "";
     $("stationResults").innerHTML = `
       <div class="empty">
         駅名検索に失敗しました。<br>
-        少し時間をおいて再度お試しください。
+        時間をおいて再度お試しください。
       </div>
     `;
 
-    console.error("駅名検索エラー",error);
+    console.error(error);
   }
 }
 
 function onSearchInput() {
   renderRoutes();
-
   clearTimeout(stationSearchTimer);
 
   const keyword = $("search").value.trim();
@@ -772,15 +858,13 @@ function onSearchInput() {
   },400);
 }
 
-/* ==========================================
-   路線詳細・駅一覧
-========================================== */
+/* 路線詳細・駅一覧 */
 
 async function showDetails(id) {
   const line = allLines.find(item => item.id === id);
   if (!line) return;
 
-  const status = getStatus(line);
+  const requestId = ++detailRequest;
 
   $("modalTitle").textContent = line.name;
 
@@ -789,41 +873,18 @@ async function showDetails(id) {
       <div class="detail-label">鉄道会社</div>
       <div>${escapeHTML(line.company)}</div>
     </div>
-
     <div class="detail-row">
       <div class="detail-label">地域</div>
       <div>${escapeHTML(line.region)}</div>
     </div>
-
     <div class="detail-row">
       <div class="detail-label">運行状況</div>
-      <div>
-        <span class="badge ${status.status}">
-          ${statusNames[status.status]}
-        </span>
-      </div>
+      <div><span class="badge unknown">情報未取得</span></div>
     </div>
-
-    <div class="detail-row">
-      <div class="detail-label">遅延時間</div>
-      <div>情報なし</div>
-    </div>
-
-    <div class="detail-row">
-      <div class="detail-label">発生原因</div>
-      <div>${escapeHTML(status.cause)}</div>
-    </div>
-
-    <div class="detail-row">
-      <div class="detail-label">影響区間</div>
-      <div>${escapeHTML(status.section)}</div>
-    </div>
-
     <div class="detail-row">
       <div class="detail-label">詳細情報</div>
-      <div>${escapeHTML(status.message)}</div>
+      <div>リアルタイム運行情報は現在未接続です。</div>
     </div>
-
     <div class="station-list" id="stationList">
       <h3>駅一覧</h3>
       <p class="count">駅情報を取得しています…</p>
@@ -833,81 +894,78 @@ async function showDetails(id) {
   $("modal").classList.remove("hidden");
 
   try {
-    const stations = await getJSON(
-      "https://train.teraren.com/lines/" +
-      encodeURIComponent(id) +
+    const data = await getJSON(
+      "https://train.teraren.com/lines/"+
+      encodeURIComponent(id)+
       "/stations.json"
     );
 
-    const list = Array.isArray(stations)
-      ? stations
-      : (stations.items || stations.stations || []);
+    if (requestId !== detailRequest) return;
 
-    const stationHTML = list.map(station => {
-      const name = getValue(
-        station,
-        ["station_name","name"],
-        "名称不明"
-      );
-
-      return `
-        <div class="station">
-          ${escapeHTML(name)}駅
-        </div>
-      `;
-    }).join("");
+    const list = Array.isArray(data)
+      ? data
+      : (data.items || data.stations || []);
 
     $("stationList").innerHTML = `
       <h3>駅一覧（${list.length}駅）</h3>
-      ${stationHTML ||
-        '<p class="count">駅情報がありません。</p>'}
-    `;
+      ${
+        list.length
+          ? list.map((station,index) => {
+              const name = getValue(
+                station,
+                ["station_name","name"],
+                "名称不明"
+              );
 
-  } catch (error) {
-    console.error("駅一覧取得エラー",error);
+              return `
+                <div class="station">
+                  ${index+1}. ${escapeHTML(name)}駅
+                </div>
+              `;
+            }).join("")
+          : '<p class="count">駅情報がありません。</p>'
+      }
+    `;
+  } catch(error) {
+    if (requestId !== detailRequest) return;
 
     $("stationList").innerHTML =
       '<h3>駅一覧</h3><p class="count">駅情報を取得できませんでした。</p>';
+
+    console.error(error);
   }
 }
 
-/* ==========================================
-   更新処理
-========================================== */
+/* 全体更新 */
 
 async function updateAll() {
   if (updating) return;
 
   updating = true;
-
   $("refresh").disabled = true;
   $("refresh").textContent = "更新中…";
 
   try {
     await loadLines();
-    await loadStatuses();
 
     renderStats();
     renderRoutes();
-    recordChanges();
 
     $("updated").textContent =
-      "最終更新：" +
-      new Date().toLocaleString("ja-JP");
+      "最終更新："+new Date().toLocaleString("ja-JP");
 
-  } catch (error) {
+  } catch(error) {
     console.error(error);
 
     $("routes").innerHTML = `
       <div class="loading">
         路線情報を取得できませんでした。<br>
-        インターネット接続を確認して再度更新してください。<br>
+        インターネット接続を確認してください。<br>
         ${escapeHTML(error.message)}
       </div>
     `;
 
     $("updated").textContent = "データ取得エラー";
-
   } finally {
     updating = false;
     $("refresh").disabled = false;
@@ -915,14 +973,10 @@ async function updateAll() {
   }
 }
 
-/* ==========================================
-   イベント
-========================================== */
+/* イベント */
 
 $("refresh").addEventListener("click",updateAll);
-
 $("search").addEventListener("input",onSearchInput);
-
 $("region").addEventListener("change",renderRoutes);
 $("status").addEventListener("change",renderRoutes);
 
@@ -940,9 +994,7 @@ document.addEventListener("keydown",event => {
   }
 });
 
-/* ==========================================
-   起動
-========================================== */
+/* 起動 */
 
 loadHistory();
 renderHistory();
@@ -953,3 +1005,6 @@ setInterval(updateAll,AUTO_REFRESH);
 </script>
 </body>
 </html>
+
+  
+
