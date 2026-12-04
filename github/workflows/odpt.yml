@@ -12,11 +12,12 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Get ODPT information
+      - name: Get ODPT train information
         env:
           ODPT_KEY: ${{ secrets.ODPT_CONSUMER_KEY }}
         run: |
@@ -25,54 +26,109 @@ jobs:
           import json
           import urllib.request
           import urllib.parse
+          import urllib.error
           from datetime import datetime, timezone
 
           key = os.environ.get("ODPT_KEY")
           if not key:
-              raise RuntimeError("ODPT_CONSUMER_KEY is not set")
+              raise RuntimeError("ODPT secret is missing")
 
           params = urllib.parse.urlencode({
               "acl:consumerKey": key
           })
+
           url = (
               "https://api.odpt.org/api/v4/"
-              "odpt:TrainInformation.json?" + params
+              "odpt:TrainInformation?" + params
           )
 
           request = urllib.request.Request(
               url,
-              headers={"User-Agent": "JapanRailwayRealtime/1.0"}
+              headers={
+                  "User-Agent": "JapanRailwayRealtime/1.0"
+              }
           )
 
-          with urllib.request.urlopen(request, timeout=30) as response:
-              items = json.loads(response.read().decode("utf-8"))
+          try:
+              with urllib.request.urlopen(
+                  request, timeout=30
+              ) as response:
+                  source_items = json.loads(
+                      response.read().decode("utf-8")
+                  )
+          except urllib.error.HTTPError as error:
+              raise RuntimeError(
+                  "ODPT API error: HTTP " + str(error.code)
+              )
 
-          if not isinstance(items, list):
+          if not isinstance(source_items, list):
               raise RuntimeError("Unexpected ODPT response")
+
+          items = []
+
+          for item in source_items:
+              if not isinstance(item, dict):
+                  continue
+
+              # アプリ表示に必要な項目だけを保存
+              fields = [
+                  "odpt:railway",
+                  "odpt:railwayTitle",
+                  "odpt:operator",
+                  "odpt:operatorTitle",
+                  "odpt:trainInformationText",
+                  "odpt:timeOfOrigin",
+                  "odpt:frequency",
+                  "dc:date",
+                  "dct:valid"
+              ]
+
+              cleaned = {
+                  field: item[field]
+                  for field in fields
+                  if field in item
+              }
+
+              items.append(cleaned)
 
           result = {
               "source": "公共交通オープンデータセンター（ODPT）",
-              "fetchedAt": datetime.now(timezone.utc).isoformat(),
+              "fetchedAt": datetime.now(
+                  timezone.utc
+              ).isoformat(),
               "items": items
           }
 
           os.makedirs("data", exist_ok=True)
+
           with open(
               "data/odpt-train-information.json",
               "w",
               encoding="utf-8"
           ) as file:
-              json.dump(result, file, ensure_ascii=False, indent=2)
+              json.dump(
+                  result,
+                  file,
+                  ensure_ascii=False,
+                  indent=2
+              )
 
-          print("取得した運行情報:", len(items), "件")
+          print(
+              "ODPT運行情報取得完了:",
+              len(items),
+              "件"
+          )
           PY
 
       - name: Save updated data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git add data/odpt-train-information.json
+
           if ! git diff --cached --quiet; then
             git commit -m "Update ODPT train information"
             git push
           fi
+
