@@ -1,3 +1,4 @@
+
 name: ODPT Railway Information
 
 on:
@@ -44,7 +45,8 @@ jobs:
           request = urllib.request.Request(
               url,
               headers={
-                  "User-Agent": "JapanRailwayRealtime/1.0"
+                  "User-Agent": "JapanRailwayRealtime/1.1",
+                  "Accept": "application/json"
               }
           )
 
@@ -59,27 +61,34 @@ jobs:
               raise RuntimeError(
                   "ODPT API error: HTTP " + str(error.code)
               )
+          except urllib.error.URLError as error:
+              raise RuntimeError(
+                  "ODPT connection error: " + str(error.reason)
+              )
 
           if not isinstance(source_items, list):
               raise RuntimeError("Unexpected ODPT response")
+
+          fields = [
+              "@id",
+              "owl:sameAs",
+              "odpt:railway",
+              "odpt:railwayTitle",
+              "odpt:operator",
+              "odpt:operatorTitle",
+              "odpt:trainInformationStatus",
+              "odpt:trainInformationText",
+              "odpt:timeOfOrigin",
+              "odpt:frequency",
+              "dc:date",
+              "dct:valid"
+          ]
 
           items = []
 
           for item in source_items:
               if not isinstance(item, dict):
                   continue
-
-              fields = [
-                  "odpt:railway",
-                  "odpt:railwayTitle",
-                  "odpt:operator",
-                  "odpt:operatorTitle",
-                  "odpt:trainInformationText",
-                  "odpt:timeOfOrigin",
-                  "odpt:frequency",
-                  "dc:date",
-                  "dct:valid"
-              ]
 
               cleaned = {
                   field: item[field]
@@ -94,6 +103,7 @@ jobs:
               "fetchedAt": datetime.now(
                   timezone.utc
               ).isoformat(),
+              "itemCount": len(items),
               "items": items
           }
 
@@ -111,11 +121,8 @@ jobs:
                   indent=2
               )
 
-          print(
-              "ODPT運行情報取得完了:",
-              len(items),
-              "件"
-          )
+          print("ODPT運行情報取得完了:", len(items), "件")
+          print("有効期限情報も保存しました。")
           PY
 
       - name: Save updated data
@@ -128,4 +135,6 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "Update ODPT train information"
             git push
+          else
+            echo "運行情報に変更はありません。"
           fi
