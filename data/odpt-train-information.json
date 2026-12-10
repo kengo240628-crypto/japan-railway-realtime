@@ -1,48 +1,8 @@
 {
   "source": "公共交通オープンデータセンター（ODPT）",
-  "fetchedAt": "2026-12-10T07:32:48.420612+00:00",
+  "fetchedAt": "2026-12-10T07:34:57.373979+00:00",
   "itemCount": 21,
   "items": [
-    {
-      "@id": "urn:uuid:a1841dfc-9cd8-4874-91c8-98d96e173903",
-      "owl:sameAs": "odpt.TrainInformation:YokohamaMunicipal.Blue",
-      "odpt:railway": "odpt.Railway:YokohamaMunicipal.Blue",
-      "odpt:operator": "odpt.Operator:YokohamaMunicipal",
-      "odpt:trainInformationText": {
-        "en": "Normal service",
-        "ja": "平常運行"
-      },
-      "dc:date": "2026-12-10T16:32:01+09:00",
-      "dct:valid": "2026-12-10T16:37:01+09:00"
-    },
-    {
-      "@id": "urn:uuid:29342dca-6f17-4049-9a9e-567b091a0c4e",
-      "owl:sameAs": "odpt.TrainInformation:YokohamaMunicipal.Green",
-      "odpt:railway": "odpt.Railway:YokohamaMunicipal.Green",
-      "odpt:operator": "odpt.Operator:YokohamaMunicipal",
-      "odpt:trainInformationText": {
-        "en": "Normal service",
-        "ja": "平常運行"
-      },
-      "dc:date": "2026-12-10T16:32:01+09:00",
-      "dct:valid": "2026-12-10T16:37:01+09:00"
-    },
-    {
-      "@id": "urn:uuid:0b02d53f-07c6-465c-8fa1-c0a450c75784",
-      "owl:sameAs": "odpt.TrainInformation:MIR.TsukubaExpress",
-      "odpt:railway": "odpt.Railway:MIR.TsukubaExpress",
-      "odpt:operator": "odpt.Operator:MIR",
-      "odpt:trainInformationText": {
-        "en": "Service On Schedule",
-        "ja": "現在、平常通り運転しています。",
-        "ko": "현재, 평상시대로 운행하고 있습니다.",
-        "zh-Hans": "现在正常运行。",
-        "zh-Hant": "現在正常運行。"
-      },
-      "odpt:timeOfOrigin": "2026-12-10T04:00:00+09:00",
-      "dc:date": "2026-12-10T16:32:00+09:00",
-      "dct:valid": "2026-12-10T16:37:00+09:00"
-    },
     {
       "@id": "urn:uuid:eb40426e-11cc-4d2b-a59b-669bb1ab19fa",
       "owl:sameAs": "odpt.TrainInformation:TokyoMetro.Ginza",
@@ -55,19 +15,8 @@
         "zh-Hans": "通常运行",
         "zh-Hant": "正常行駛"
       },
-      "dc:date": "2026-12-10T16:32:00+09:00",
-      "dct:valid": "2026-12-10T16:37:00+09:00"
-    },
-    {
-      "@id": "urn:uuid:fb04ce5e-57ec-4313-9ead-650b455bd8a1",
-      "owl:sameAs": "odpt.TrainInformation:TamaMonorail.TamaMonorail",
-      "odpt:railway": "odpt.Railway:TamaMonorail.TamaMonorail",
-      "odpt:operator": "odpt.Operator:TamaMonorail",
-      "odpt:trainInformationText": {
-        "ja": "平常通り運転しております。"
-      },
-      "dc:date": "2026-12-10T16:32:00+09:00",
-      "dct:valid": "2026-12-10T16:37:00+09:00"
+      "dc:date": "2026-12-10T16:34:00+09:00",
+      "dct:valid": "2026-12-10T16:39:00+09:00"
     },
     {
       "@id": "urn:uuid:86838011-a171-4546-a2c3-b92e51ee5704",
@@ -81,8 +30,8 @@
         "zh-Hans": "通常运行",
         "zh-Hant": "正常行駛"
       },
-      "dc:date": "2026-12-10T16:32:00+09:00",
-      "dct:valid": "2026-12-10T16:37:00+09:00"
+      "dc:date": "2026-12-10T16:34:00+09:00",
+      "dct:valid": "2026-12-10T16:39:00+09:00"
     },
     {
       "@id": "urn:uuid:5a99bdd1-8ce2-47d1-89a1-00015b43bcd8",
@@ -96,8 +45,8 @@
         "zh-Hans": "通常运行",
         "zh-Hant": "正常行駛"
       },
-      "dc:date": "2026-12-10T16:32:00+09:00",
-      "dct:valid": "2026-12-10T16:37:00+09:00"
+      "dc:date": "2026-12-10T16:34:00+09:00",
+      "dct:valid": "2026-12-10T16:39:00+09:00"
     },
     {
       "@id": "urn:uuid:b7939371-a894-46fd-a465-15a931fcc515",
@@ -111,8 +60,8 @@
         "zh-Hans": "通常运行",
         "zh-Hant": "正常行駛"
       },
-      "dc:date": "2026-12-10T16:32:00+09:00",
-      "dct:valid": "2026-12-10T16:37:00+09:00"
+      "dc:date": "2026-12-10T16:34:00+09:00",
+      "dct:valid": "2026-12-10T16:39:00+09:00"
     },
     {
       "@id": "urn:uuid:394fc7d1-5b7b-418c-8986-c648b7b152c4",
@@ -126,8 +75,8 @@
         "zh-Hans": "通常运行",
         "zh-Hant": "正常行駛"
       },
-      "dc:date": "2026-12-10T16:32:00+09:00",
-      "dct:valid": "2026-12-10T16:37:00+09:00"
+      "dc:date": "2026-12-10T16:34:00+09:00",
+      "dct:valid": "2026-12-10T16:39:00+09:00"
     },
     {
       "@id": "urn:uuid:af2d587c-7216-4d34-aa06-6c339a2e3a4a",
@@ -141,8 +90,8 @@
         "zh-Hans": "通常运行",
         "zh-Hant": "正常行駛"
       },
-      "dc:date": "2026-12-10T16:32:00+09:00",
-      "dct:valid": "2026-12-10T16:37:00+09:00"
+      "dc:date": "2026-12-10T16:34:00+09:00",
+      "dct:valid": "2026-12-10T16:39:00+09:00"
     },
     {
       "@id": "urn:uuid:6be61380-6dd2-482b-815e-ee729d9faf24",
@@ -156,8 +105,8 @@
         "zh-Hans": "通常运行",
         "zh-Hant": "正常行駛"
       },
-      "dc:date": "2026-12-10T16:32:00+09:00",
-      "dct:valid": "2026-12-10T16:37:00+09:00"
+      "dc:date": "2026-12-10T16:34:00+09:00",
+      "dct:valid": "2026-12-10T16:39:00+09:00"
     },
     {
       "@id": "urn:uuid:608d504c-25fd-4f05-9779-51578cdfa9bf",
@@ -171,8 +120,8 @@
         "zh-Hans": "通常运行",
         "zh-Hant": "正常行駛"
       },
-      "dc:date": "2026-12-10T16:32:00+09:00",
-      "dct:valid": "2026-12-10T16:37:00+09:00"
+      "dc:date": "2026-12-10T16:34:00+09:00",
+      "dct:valid": "2026-12-10T16:39:00+09:00"
     },
     {
       "@id": "urn:uuid:53d31f2d-8d65-4671-99a2-245cf5331fd6",
@@ -186,8 +135,8 @@
         "zh-Hans": "通常运行",
         "zh-Hant": "正常行駛"
       },
-      "dc:date": "2026-12-10T16:32:00+09:00",
-      "dct:valid": "2026-12-10T16:37:00+09:00"
+      "dc:date": "2026-12-10T16:34:00+09:00",
+      "dct:valid": "2026-12-10T16:39:00+09:00"
     },
     {
       "@id": "urn:uuid:c14511a1-25e7-43c0-818a-8914f2702263",
@@ -204,8 +153,8 @@
       "odpt:trainInformationText": {
         "ja": "一部の列車に遅れが出ています。"
       },
-      "dc:date": "2026-12-10T16:32:00+09:00",
-      "dct:valid": "2026-12-10T16:37:00+09:00"
+      "dc:date": "2026-12-10T16:34:00+09:00",
+      "dct:valid": "2026-12-10T16:39:00+09:00"
     },
     {
       "@id": "urn:uuid:909abe4c-ee32-4fb9-aeb5-fcbd4252614a",
@@ -216,8 +165,8 @@
         "ja": "現在、１５分以上の遅延はありません。"
       },
       "odpt:timeOfOrigin": "2026-12-09T09:53:00+09:00",
-      "dc:date": "2026-12-10T16:32:00+09:00",
-      "dct:valid": "2026-12-10T16:37:00+09:00"
+      "dc:date": "2026-12-10T16:34:00+09:00",
+      "dct:valid": "2026-12-10T16:39:00+09:00"
     },
     {
       "@id": "urn:uuid:52ca3805-54ff-410c-b123-3ab3b284e380",
@@ -228,8 +177,8 @@
         "ja": "現在、１５分以上の遅延はありません。"
       },
       "odpt:timeOfOrigin": "2026-12-10T12:34:00+09:00",
-      "dc:date": "2026-12-10T16:32:00+09:00",
-      "dct:valid": "2026-12-10T16:37:00+09:00"
+      "dc:date": "2026-12-10T16:34:00+09:00",
+      "dct:valid": "2026-12-10T16:39:00+09:00"
     },
     {
       "@id": "urn:uuid:78e88e83-96b5-4cba-a890-917b21faecfb",
@@ -243,8 +192,8 @@
         "ja": "新宿線は、16時10分頃、船堀駅にて発生した車両点検のため、ダイヤが乱れています。振替輸送を実施しています。"
       },
       "odpt:timeOfOrigin": "2026-12-10T16:23:00+09:00",
-      "dc:date": "2026-12-10T16:32:00+09:00",
-      "dct:valid": "2026-12-10T16:37:00+09:00"
+      "dc:date": "2026-12-10T16:34:00+09:00",
+      "dct:valid": "2026-12-10T16:39:00+09:00"
     },
     {
       "@id": "urn:uuid:4aeee8ec-9175-4cf4-8ece-382b2ca6ca7c",
@@ -255,8 +204,8 @@
         "ja": "現在、１５分以上の遅延はありません。"
       },
       "odpt:timeOfOrigin": "2026-12-10T00:00:00+09:00",
-      "dc:date": "2026-12-10T16:32:00+09:00",
-      "dct:valid": "2026-12-10T16:37:00+09:00"
+      "dc:date": "2026-12-10T16:34:00+09:00",
+      "dct:valid": "2026-12-10T16:39:00+09:00"
     },
     {
       "@id": "urn:uuid:195b61c0-fde7-400c-927b-e7402f08935e",
@@ -267,8 +216,8 @@
         "ja": "現在、１５分以上の遅延はありません。"
       },
       "odpt:timeOfOrigin": "2026-12-10T00:00:00+09:00",
-      "dc:date": "2026-12-10T16:32:00+09:00",
-      "dct:valid": "2026-12-10T16:37:00+09:00"
+      "dc:date": "2026-12-10T16:34:00+09:00",
+      "dct:valid": "2026-12-10T16:39:00+09:00"
     },
     {
       "@id": "urn:uuid:f0acc92a-6bbe-4702-9030-570c55a425a5",
@@ -279,8 +228,19 @@
         "ja": "現在、１５分以上の遅延はありません。"
       },
       "odpt:timeOfOrigin": "2026-12-10T00:00:00+09:00",
-      "dc:date": "2026-12-10T16:32:00+09:00",
-      "dct:valid": "2026-12-10T16:37:00+09:00"
+      "dc:date": "2026-12-10T16:34:00+09:00",
+      "dct:valid": "2026-12-10T16:39:00+09:00"
+    },
+    {
+      "@id": "urn:uuid:fb04ce5e-57ec-4313-9ead-650b455bd8a1",
+      "owl:sameAs": "odpt.TrainInformation:TamaMonorail.TamaMonorail",
+      "odpt:railway": "odpt.Railway:TamaMonorail.TamaMonorail",
+      "odpt:operator": "odpt.Operator:TamaMonorail",
+      "odpt:trainInformationText": {
+        "ja": "平常通り運転しております。"
+      },
+      "dc:date": "2026-12-10T16:34:00+09:00",
+      "dct:valid": "2026-12-10T16:39:00+09:00"
     },
     {
       "@id": "urn:uuid:7d696083-358e-4850-b233-480776d096cf",
@@ -290,8 +250,48 @@
       "odpt:trainInformationText": {
         "ja": "平常通り運転しています。"
       },
-      "dc:date": "2026-12-10T16:32:00+09:00",
-      "dct:valid": "2026-12-10T16:37:00+09:00"
+      "dc:date": "2026-12-10T16:34:00+09:00",
+      "dct:valid": "2026-12-10T16:39:00+09:00"
+    },
+    {
+      "@id": "urn:uuid:0b02d53f-07c6-465c-8fa1-c0a450c75784",
+      "owl:sameAs": "odpt.TrainInformation:MIR.TsukubaExpress",
+      "odpt:railway": "odpt.Railway:MIR.TsukubaExpress",
+      "odpt:operator": "odpt.Operator:MIR",
+      "odpt:trainInformationText": {
+        "en": "Service On Schedule",
+        "ja": "現在、平常通り運転しています。",
+        "ko": "현재, 평상시대로 운행하고 있습니다.",
+        "zh-Hans": "现在正常运行。",
+        "zh-Hant": "現在正常運行。"
+      },
+      "odpt:timeOfOrigin": "2026-12-10T04:00:00+09:00",
+      "dc:date": "2026-12-10T16:34:00+09:00",
+      "dct:valid": "2026-12-10T16:39:00+09:00"
+    },
+    {
+      "@id": "urn:uuid:a1841dfc-9cd8-4874-91c8-98d96e173903",
+      "owl:sameAs": "odpt.TrainInformation:YokohamaMunicipal.Blue",
+      "odpt:railway": "odpt.Railway:YokohamaMunicipal.Blue",
+      "odpt:operator": "odpt.Operator:YokohamaMunicipal",
+      "odpt:trainInformationText": {
+        "en": "Normal service",
+        "ja": "平常運行"
+      },
+      "dc:date": "2026-12-10T16:34:01+09:00",
+      "dct:valid": "2026-12-10T16:39:01+09:00"
+    },
+    {
+      "@id": "urn:uuid:29342dca-6f17-4049-9a9e-567b091a0c4e",
+      "owl:sameAs": "odpt.TrainInformation:YokohamaMunicipal.Green",
+      "odpt:railway": "odpt.Railway:YokohamaMunicipal.Green",
+      "odpt:operator": "odpt.Operator:YokohamaMunicipal",
+      "odpt:trainInformationText": {
+        "en": "Normal service",
+        "ja": "平常運行"
+      },
+      "dc:date": "2026-12-10T16:34:01+09:00",
+      "dct:valid": "2026-12-10T16:39:01+09:00"
     }
   ]
 }
