@@ -1,10 +1,10 @@
 {
   "source": "公共交通オープンデータセンター（ODPT）",
-  "fetchedAt": "2026-12-13T10:08:16.560591+00:00",
+  "fetchedAt": "2026-12-14T01:50:51.692935+00:00",
   "itemCount": 21,
   "items": [
     {
-      "@id": "urn:uuid:6428895d-cc69-416b-b673-97583beb31c8",
+      "@id": "urn:uuid:5845f50b-ae48-43d4-bf79-c4873f16bcf2",
       "owl:sameAs": "odpt.TrainInformation:TokyoMetro.Ginza",
       "odpt:railway": "odpt.Railway:TokyoMetro.Ginza",
       "odpt:operator": "odpt.Operator:TokyoMetro",
@@ -15,56 +15,65 @@
         "zh-Hans": "通常运行",
         "zh-Hant": "正常行駛"
       },
-      "dc:date": "2026-12-13T19:08:00+09:00",
-      "dct:valid": "2026-12-13T19:13:00+09:00"
+      "dc:date": "2026-12-14T10:50:00+09:00",
+      "dct:valid": "2026-12-14T10:55:00+09:00"
     },
     {
-      "@id": "urn:uuid:cbcdc8ab-e069-4242-8097-fad1aa3c8cc5",
+      "@id": "urn:uuid:7fe0af94-0ee8-41b6-bc95-029b7c27d2bb",
       "owl:sameAs": "odpt.TrainInformation:TokyoMetro.Marunouchi",
       "odpt:railway": "odpt.Railway:TokyoMetro.Marunouchi",
       "odpt:operator": "odpt.Operator:TokyoMetro",
-      "odpt:trainInformationText": {
-        "en": "Normal service",
-        "ja": "現在、平常どおり運転しています。",
-        "ko": "정상 운행",
-        "zh-Hans": "通常运行",
-        "zh-Hant": "正常行駛"
+      "odpt:trainInformationStatus": {
+        "en": "Train schedule altered",
+        "ja": "ダイヤ乱れ",
+        "ko": "운행 지연",
+        "zh-Hans": "运行时刻表紊乱",
+        "zh-Hant": "行車時間混亂"
       },
-      "dc:date": "2026-12-13T19:08:00+09:00",
-      "dct:valid": "2026-12-13T19:13:00+09:00"
+      "odpt:trainInformationText": {
+        "ja": "8時19分頃、大手町駅でお客様救護のため、ダイヤが乱れています。"
+      },
+      "dc:date": "2026-12-14T10:50:00+09:00",
+      "dct:valid": "2026-12-14T10:55:00+09:00"
     },
     {
-      "@id": "urn:uuid:0c914ab6-f651-48ac-84fe-d1d4dff8d1b0",
+      "@id": "urn:uuid:aa2e82e9-e9df-4297-a3e8-0e7f9f689c70",
       "owl:sameAs": "odpt.TrainInformation:TokyoMetro.MarunouchiBranch",
       "odpt:railway": "odpt.Railway:TokyoMetro.MarunouchiBranch",
       "odpt:operator": "odpt.Operator:TokyoMetro",
-      "odpt:trainInformationText": {
-        "en": "Normal service",
-        "ja": "現在、平常どおり運転しています。",
-        "ko": "정상 운행",
-        "zh-Hans": "通常运行",
-        "zh-Hant": "正常行駛"
+      "odpt:trainInformationStatus": {
+        "en": "Train schedule altered",
+        "ja": "ダイヤ乱れ",
+        "ko": "운행 지연",
+        "zh-Hans": "运行时刻表紊乱",
+        "zh-Hant": "行車時間混亂"
       },
-      "dc:date": "2026-12-13T19:08:00+09:00",
-      "dct:valid": "2026-12-13T19:13:00+09:00"
+      "odpt:trainInformationText": {
+        "ja": "8時19分頃、大手町駅でお客様救護のため、ダイヤが乱れています。"
+      },
+      "dc:date": "2026-12-14T10:50:00+09:00",
+      "dct:valid": "2026-12-14T10:55:00+09:00"
     },
     {
-      "@id": "urn:uuid:77ded9e9-8165-4e12-99dc-169d17b6d2f7",
+      "@id": "urn:uuid:6dcd8ae7-0929-45f6-b64d-42199efb6346",
       "owl:sameAs": "odpt.TrainInformation:TokyoMetro.Hibiya",
       "odpt:railway": "odpt.Railway:TokyoMetro.Hibiya",
       "odpt:operator": "odpt.Operator:TokyoMetro",
-      "odpt:trainInformationText": {
-        "en": "Normal service",
-        "ja": "現在、平常どおり運転しています。",
-        "ko": "정상 운행",
-        "zh-Hans": "通常运行",
-        "zh-Hant": "正常行駛"
+      "odpt:trainInformationStatus": {
+        "en": "Train schedule altered",
+        "ja": "ダイヤ乱れ",
+        "ko": "운행 지연",
+        "zh-Hans": "运行时刻表紊乱",
+        "zh-Hant": "行車時間混亂"
       },
-      "dc:date": "2026-12-13T19:08:00+09:00",
-      "dct:valid": "2026-12-13T19:13:00+09:00"
+      "odpt:trainInformationText": {
+        "ja": "7時19分頃、東武スカイツリーライン 北千住駅で車両点検のため、ダイヤが乱れています。"
+      },
+      "dc:date": "2026-12-14T10:50:00+09:00",
+      "dct:valid": "2026-12-14T10:55:00+09:00"
     },
     {
-      "@id": "urn:uuid:b48208e9-6fb9-4607-8f6a-b6f538664ef4",
+      "@id": "urn:uuid:3be5516f-3773-4d65-8bc4-95afbd2daedb",
       "owl:sameAs": "odpt.TrainInformation:TokyoMetro.Tozai",
       "odpt:railway": "odpt.Railway:TokyoMetro.Tozai",
       "odpt:operator": "odpt.Operator:TokyoMetro",
@@ -75,28 +84,49 @@
         "zh-Hans": "通常运行",
         "zh-Hant": "正常行駛"
       },
-      "dc:date": "2026-12-13T19:08:00+09:00",
-      "dct:valid": "2026-12-13T19:13:00+09:00"
+      "dc:date": "2026-12-14T10:50:00+09:00",
+      "dct:valid": "2026-12-14T10:55:00+09:00"
     },
     {
-      "@id": "urn:uuid:76093bcc-3677-4221-956f-2a3246c7dfd4",
+      "@id": "urn:uuid:bda2fe9b-aa01-48eb-adc5-750458b7b379",
       "owl:sameAs": "odpt.TrainInformation:TokyoMetro.Chiyoda",
       "odpt:railway": "odpt.Railway:TokyoMetro.Chiyoda",
       "odpt:operator": "odpt.Operator:TokyoMetro",
-      "odpt:trainInformationText": {
-        "en": "Normal service",
-        "ja": "現在、平常どおり運転しています。",
-        "ko": "정상 운행",
-        "zh-Hans": "通常运行",
-        "zh-Hant": "正常行駛"
+      "odpt:trainInformationStatus": {
+        "en": "Train schedule altered",
+        "ja": "ダイヤ乱れ",
+        "ko": "운행 지연",
+        "zh-Hans": "运行时刻表紊乱",
+        "zh-Hant": "行車時間混亂"
       },
-      "dc:date": "2026-12-13T19:08:00+09:00",
-      "dct:valid": "2026-12-13T19:13:00+09:00"
+      "odpt:trainInformationText": {
+        "ja": "8時42分頃、湯島駅でドア点検のため、ダイヤが乱れています。 この影響で小田急小田原線との直通運転を中止しています。"
+      },
+      "dc:date": "2026-12-14T10:50:00+09:00",
+      "dct:valid": "2026-12-14T10:55:00+09:00"
     },
     {
-      "@id": "urn:uuid:543fe8fe-cb0b-4cc8-b861-2234cf5e6a07",
+      "@id": "urn:uuid:26afeecc-77c9-4421-ab41-412bba6b3782",
       "owl:sameAs": "odpt.TrainInformation:TokyoMetro.Yurakucho",
       "odpt:railway": "odpt.Railway:TokyoMetro.Yurakucho",
+      "odpt:operator": "odpt.Operator:TokyoMetro",
+      "odpt:trainInformationStatus": {
+        "en": "Train schedule altered",
+        "ja": "ダイヤ乱れ",
+        "ko": "운행 지연",
+        "zh-Hans": "运行时刻表紊乱",
+        "zh-Hant": "行車時間混亂"
+      },
+      "odpt:trainInformationText": {
+        "ja": "8時18分頃、池袋駅で荷物挟まりのため、ダイヤが乱れています。  只今、東京メトロ線、都営地下鉄線、ＪＲ線、東武線、小田急線、西武線、りんかい線、ゆりかもめ線、つくばエクスプレス線に振替輸送を実施しています。"
+      },
+      "dc:date": "2026-12-14T10:50:00+09:00",
+      "dct:valid": "2026-12-14T10:55:00+09:00"
+    },
+    {
+      "@id": "urn:uuid:916cfd4e-c8d3-4f07-8553-4b45ff99abe0",
+      "owl:sameAs": "odpt.TrainInformation:TokyoMetro.Hanzomon",
+      "odpt:railway": "odpt.Railway:TokyoMetro.Hanzomon",
       "odpt:operator": "odpt.Operator:TokyoMetro",
       "odpt:trainInformationStatus": {
         "en": "Some trains delayed",
@@ -108,26 +138,11 @@
       "odpt:trainInformationText": {
         "ja": "一部の列車に遅れが出ています。"
       },
-      "dc:date": "2026-12-13T19:08:00+09:00",
-      "dct:valid": "2026-12-13T19:13:00+09:00"
+      "dc:date": "2026-12-14T10:50:00+09:00",
+      "dct:valid": "2026-12-14T10:55:00+09:00"
     },
     {
-      "@id": "urn:uuid:e8d008dc-b3cf-499a-8a81-8207118ba32b",
-      "owl:sameAs": "odpt.TrainInformation:TokyoMetro.Hanzomon",
-      "odpt:railway": "odpt.Railway:TokyoMetro.Hanzomon",
-      "odpt:operator": "odpt.Operator:TokyoMetro",
-      "odpt:trainInformationText": {
-        "en": "Normal service",
-        "ja": "現在、平常どおり運転しています。",
-        "ko": "정상 운행",
-        "zh-Hans": "通常运行",
-        "zh-Hant": "正常行駛"
-      },
-      "dc:date": "2026-12-13T19:08:00+09:00",
-      "dct:valid": "2026-12-13T19:13:00+09:00"
-    },
-    {
-      "@id": "urn:uuid:65022984-3c79-4901-9573-b3bfcc761b3a",
+      "@id": "urn:uuid:5e250fa5-5434-4eb4-8796-4a6383f5da31",
       "owl:sameAs": "odpt.TrainInformation:TokyoMetro.Namboku",
       "odpt:railway": "odpt.Railway:TokyoMetro.Namboku",
       "odpt:operator": "odpt.Operator:TokyoMetro",
@@ -138,136 +153,29 @@
         "zh-Hans": "通常运行",
         "zh-Hant": "正常行駛"
       },
-      "dc:date": "2026-12-13T19:08:00+09:00",
-      "dct:valid": "2026-12-13T19:13:00+09:00"
+      "dc:date": "2026-12-14T10:50:00+09:00",
+      "dct:valid": "2026-12-14T10:55:00+09:00"
     },
     {
-      "@id": "urn:uuid:752a743e-cb22-4237-8f7d-6318e43fe0d0",
+      "@id": "urn:uuid:8e12dd3e-0d09-4bb5-b7a7-bd5c56704d00",
       "owl:sameAs": "odpt.TrainInformation:TokyoMetro.Fukutoshin",
       "odpt:railway": "odpt.Railway:TokyoMetro.Fukutoshin",
       "odpt:operator": "odpt.Operator:TokyoMetro",
       "odpt:trainInformationStatus": {
-        "en": "Some trains delayed",
-        "ja": "一部列車遅延",
-        "ko": "일부 열차 지연",
-        "zh-Hans": "部分列车晚点",
-        "zh-Hant": "部分列車誤點"
+        "en": "Train schedule altered",
+        "ja": "ダイヤ乱れ",
+        "ko": "운행 지연",
+        "zh-Hans": "运行时刻表紊乱",
+        "zh-Hant": "行車時間混亂"
       },
       "odpt:trainInformationText": {
-        "ja": "一部の列車に遅れが出ています。"
+        "ja": "8時18分頃、有楽町線内で荷物挟まりのため、ダイヤが乱れています。  只今、東京メトロ線、都営地下鉄線、ＪＲ線、東急線、東武線、小田急線、京王線、西武線に振替輸送を実施しています。"
       },
-      "dc:date": "2026-12-13T19:08:00+09:00",
-      "dct:valid": "2026-12-13T19:13:00+09:00"
+      "dc:date": "2026-12-14T10:50:00+09:00",
+      "dct:valid": "2026-12-14T10:55:00+09:00"
     },
     {
-      "@id": "urn:uuid:bc2a8fe3-b960-4a1b-8c87-2002f3c4d86b",
-      "owl:sameAs": "odpt.TrainInformation:TamaMonorail.TamaMonorail",
-      "odpt:railway": "odpt.Railway:TamaMonorail.TamaMonorail",
-      "odpt:operator": "odpt.Operator:TamaMonorail",
-      "odpt:trainInformationText": {
-        "ja": "平常通り運転しております。"
-      },
-      "dc:date": "2026-12-13T19:08:00+09:00",
-      "dct:valid": "2026-12-13T19:13:00+09:00"
-    },
-    {
-      "@id": "urn:uuid:f27753e5-6d83-45ec-baf8-11d07dfcc867",
-      "owl:sameAs": "odpt.TrainInformation:Toei.Asakusa",
-      "odpt:railway": "odpt.Railway:Toei.Asakusa",
-      "odpt:operator": "odpt.Operator:Toei",
-      "odpt:trainInformationText": {
-        "ja": "現在、１５分以上の遅延はありません。"
-      },
-      "odpt:timeOfOrigin": "2026-12-11T15:26:00+09:00",
-      "dc:date": "2026-12-13T19:08:00+09:00",
-      "dct:valid": "2026-12-13T19:13:00+09:00"
-    },
-    {
-      "@id": "urn:uuid:a640cbec-6a3e-4398-9835-d84163c26bc3",
-      "owl:sameAs": "odpt.TrainInformation:Toei.Mita",
-      "odpt:railway": "odpt.Railway:Toei.Mita",
-      "odpt:operator": "odpt.Operator:Toei",
-      "odpt:trainInformationText": {
-        "ja": "現在、１５分以上の遅延はありません。"
-      },
-      "odpt:timeOfOrigin": "2026-12-11T12:39:00+09:00",
-      "dc:date": "2026-12-13T19:08:00+09:00",
-      "dct:valid": "2026-12-13T19:13:00+09:00"
-    },
-    {
-      "@id": "urn:uuid:187181e6-fd02-46d9-80ad-51e28957a579",
-      "owl:sameAs": "odpt.TrainInformation:Toei.Shinjuku",
-      "odpt:railway": "odpt.Railway:Toei.Shinjuku",
-      "odpt:operator": "odpt.Operator:Toei",
-      "odpt:trainInformationText": {
-        "ja": "現在、１５分以上の遅延はありません。"
-      },
-      "odpt:timeOfOrigin": "2026-12-10T18:00:00+09:00",
-      "dc:date": "2026-12-13T19:08:00+09:00",
-      "dct:valid": "2026-12-13T19:13:00+09:00"
-    },
-    {
-      "@id": "urn:uuid:aa7c3eb2-3965-45a9-8fb6-29dd8cdeba35",
-      "owl:sameAs": "odpt.TrainInformation:Toei.Oedo",
-      "odpt:railway": "odpt.Railway:Toei.Oedo",
-      "odpt:operator": "odpt.Operator:Toei",
-      "odpt:trainInformationText": {
-        "ja": "現在、１５分以上の遅延はありません。"
-      },
-      "odpt:timeOfOrigin": "2026-12-13T00:00:00+09:00",
-      "dc:date": "2026-12-13T19:08:00+09:00",
-      "dct:valid": "2026-12-13T19:13:00+09:00"
-    },
-    {
-      "@id": "urn:uuid:3d7491fe-dd0f-4d6e-b2ca-062d861d41df",
-      "owl:sameAs": "odpt.TrainInformation:Toei.Arakawa",
-      "odpt:railway": "odpt.Railway:Toei.Arakawa",
-      "odpt:operator": "odpt.Operator:Toei",
-      "odpt:trainInformationText": {
-        "ja": "現在、１５分以上の遅延はありません。"
-      },
-      "odpt:timeOfOrigin": "2026-12-12T18:59:00+09:00",
-      "dc:date": "2026-12-13T19:08:00+09:00",
-      "dct:valid": "2026-12-13T19:13:00+09:00"
-    },
-    {
-      "@id": "urn:uuid:e8966843-16fa-4b63-99bb-bfd5df66c530",
-      "owl:sameAs": "odpt.TrainInformation:Toei.NipporiToneri",
-      "odpt:railway": "odpt.Railway:Toei.NipporiToneri",
-      "odpt:operator": "odpt.Operator:Toei",
-      "odpt:trainInformationText": {
-        "ja": "現在、１５分以上の遅延はありません。"
-      },
-      "odpt:timeOfOrigin": "2026-12-13T00:00:00+09:00",
-      "dc:date": "2026-12-13T19:08:00+09:00",
-      "dct:valid": "2026-12-13T19:13:00+09:00"
-    },
-    {
-      "@id": "urn:uuid:331fb836-2fc3-4747-82f2-c9af40d9c108",
-      "owl:sameAs": "odpt.TrainInformation:YokohamaMunicipal.Blue",
-      "odpt:railway": "odpt.Railway:YokohamaMunicipal.Blue",
-      "odpt:operator": "odpt.Operator:YokohamaMunicipal",
-      "odpt:trainInformationText": {
-        "en": "Normal service",
-        "ja": "平常運行"
-      },
-      "dc:date": "2026-12-13T19:08:01+09:00",
-      "dct:valid": "2026-12-13T19:13:01+09:00"
-    },
-    {
-      "@id": "urn:uuid:5d371d65-a6b6-4fd4-b27d-ffaf599bd1b2",
-      "owl:sameAs": "odpt.TrainInformation:YokohamaMunicipal.Green",
-      "odpt:railway": "odpt.Railway:YokohamaMunicipal.Green",
-      "odpt:operator": "odpt.Operator:YokohamaMunicipal",
-      "odpt:trainInformationText": {
-        "en": "Normal service",
-        "ja": "平常運行"
-      },
-      "dc:date": "2026-12-13T19:08:01+09:00",
-      "dct:valid": "2026-12-13T19:13:01+09:00"
-    },
-    {
-      "@id": "urn:uuid:538e428d-0c73-4507-83b6-99619cb6754f",
+      "@id": "urn:uuid:79c4fb9f-1a35-44bd-99e6-811b82d9c5ad",
       "owl:sameAs": "odpt.TrainInformation:MIR.TsukubaExpress",
       "odpt:railway": "odpt.Railway:MIR.TsukubaExpress",
       "odpt:operator": "odpt.Operator:MIR",
@@ -278,20 +186,133 @@
         "zh-Hans": "现在正常运行。",
         "zh-Hant": "現在正常運行。"
       },
-      "odpt:timeOfOrigin": "2026-12-13T04:00:00+09:00",
-      "dc:date": "2026-12-13T19:07:00+09:00",
-      "dct:valid": "2026-12-13T19:12:00+09:00"
+      "odpt:timeOfOrigin": "2026-12-14T04:00:00+09:00",
+      "dc:date": "2026-12-14T10:50:00+09:00",
+      "dct:valid": "2026-12-14T10:55:00+09:00"
     },
     {
-      "@id": "urn:uuid:36735abe-2d85-40d1-b433-255cbf67cd17",
+      "@id": "urn:uuid:c974fae2-7b68-44b7-ab2e-4ff68f3d88e6",
+      "owl:sameAs": "odpt.TrainInformation:Toei.Asakusa",
+      "odpt:railway": "odpt.Railway:Toei.Asakusa",
+      "odpt:operator": "odpt.Operator:Toei",
+      "odpt:trainInformationStatus": {
+        "ja": "ダイヤ乱れ"
+      },
+      "odpt:trainInformationText": {
+        "ja": "浅草線は、08時38分頃、京急線内にて発生した旅客トラブルのため、ダイヤが乱れています。"
+      },
+      "odpt:timeOfOrigin": "2026-12-14T09:07:00+09:00",
+      "dc:date": "2026-12-14T10:50:00+09:00",
+      "dct:valid": "2026-12-14T10:55:00+09:00"
+    },
+    {
+      "@id": "urn:uuid:b1f09b75-023d-4a98-b9a1-d7cd4ca5605c",
+      "owl:sameAs": "odpt.TrainInformation:Toei.Mita",
+      "odpt:railway": "odpt.Railway:Toei.Mita",
+      "odpt:operator": "odpt.Operator:Toei",
+      "odpt:trainInformationText": {
+        "ja": "現在、１５分以上の遅延はありません。"
+      },
+      "odpt:timeOfOrigin": "2026-12-11T12:39:00+09:00",
+      "dc:date": "2026-12-14T10:50:00+09:00",
+      "dct:valid": "2026-12-14T10:55:00+09:00"
+    },
+    {
+      "@id": "urn:uuid:3f3bf46e-9de3-4d20-a3a2-f03cb6c2a90b",
+      "owl:sameAs": "odpt.TrainInformation:Toei.Shinjuku",
+      "odpt:railway": "odpt.Railway:Toei.Shinjuku",
+      "odpt:operator": "odpt.Operator:Toei",
+      "odpt:trainInformationStatus": {
+        "ja": "ダイヤ乱れ"
+      },
+      "odpt:trainInformationText": {
+        "ja": "新宿線は、京王線内にて発生した踏切障害のため、本八幡駅方面行列車のダイヤが乱れています。"
+      },
+      "odpt:timeOfOrigin": "2026-12-14T09:42:00+09:00",
+      "dc:date": "2026-12-14T10:50:00+09:00",
+      "dct:valid": "2026-12-14T10:55:00+09:00"
+    },
+    {
+      "@id": "urn:uuid:947507e4-47c8-41a9-884f-2c372e781d65",
+      "owl:sameAs": "odpt.TrainInformation:Toei.Oedo",
+      "odpt:railway": "odpt.Railway:Toei.Oedo",
+      "odpt:operator": "odpt.Operator:Toei",
+      "odpt:trainInformationText": {
+        "ja": "現在、１５分以上の遅延はありません。"
+      },
+      "odpt:timeOfOrigin": "2026-12-14T00:00:00+09:00",
+      "dc:date": "2026-12-14T10:50:00+09:00",
+      "dct:valid": "2026-12-14T10:55:00+09:00"
+    },
+    {
+      "@id": "urn:uuid:c947c472-8cf1-4cb6-91d4-304303c6797e",
+      "owl:sameAs": "odpt.TrainInformation:Toei.Arakawa",
+      "odpt:railway": "odpt.Railway:Toei.Arakawa",
+      "odpt:operator": "odpt.Operator:Toei",
+      "odpt:trainInformationText": {
+        "ja": "現在、１５分以上の遅延はありません。"
+      },
+      "odpt:timeOfOrigin": "2026-12-12T18:59:00+09:00",
+      "dc:date": "2026-12-14T10:50:00+09:00",
+      "dct:valid": "2026-12-14T10:55:00+09:00"
+    },
+    {
+      "@id": "urn:uuid:f75e5ac4-1211-492a-b469-1d947e198c43",
+      "owl:sameAs": "odpt.TrainInformation:Toei.NipporiToneri",
+      "odpt:railway": "odpt.Railway:Toei.NipporiToneri",
+      "odpt:operator": "odpt.Operator:Toei",
+      "odpt:trainInformationText": {
+        "ja": "現在、１５分以上の遅延はありません。"
+      },
+      "odpt:timeOfOrigin": "2026-12-14T00:00:00+09:00",
+      "dc:date": "2026-12-14T10:50:00+09:00",
+      "dct:valid": "2026-12-14T10:55:00+09:00"
+    },
+    {
+      "@id": "urn:uuid:d694f9e5-3328-4244-86af-59f218d6cf69",
+      "owl:sameAs": "odpt.TrainInformation:YokohamaMunicipal.Blue",
+      "odpt:railway": "odpt.Railway:YokohamaMunicipal.Blue",
+      "odpt:operator": "odpt.Operator:YokohamaMunicipal",
+      "odpt:trainInformationText": {
+        "en": "Normal service",
+        "ja": "平常運行"
+      },
+      "dc:date": "2026-12-14T10:50:01+09:00",
+      "dct:valid": "2026-12-14T10:55:01+09:00"
+    },
+    {
+      "@id": "urn:uuid:acc42709-5d65-493d-9e02-c2045220bba8",
+      "owl:sameAs": "odpt.TrainInformation:YokohamaMunicipal.Green",
+      "odpt:railway": "odpt.Railway:YokohamaMunicipal.Green",
+      "odpt:operator": "odpt.Operator:YokohamaMunicipal",
+      "odpt:trainInformationText": {
+        "en": "Normal service",
+        "ja": "平常運行"
+      },
+      "dc:date": "2026-12-14T10:50:01+09:00",
+      "dct:valid": "2026-12-14T10:55:01+09:00"
+    },
+    {
+      "@id": "urn:uuid:2e916eb8-ec68-4331-ab2e-496f93933b03",
       "owl:sameAs": "odpt.TrainInformation:TWR.Rinkai",
       "odpt:railway": "odpt.Railway:TWR.Rinkai",
       "odpt:operator": "odpt.Operator:TWR",
       "odpt:trainInformationText": {
         "ja": "平常通り運転しています。"
       },
-      "dc:date": "2026-12-13T19:07:00+09:00",
-      "dct:valid": "2026-12-13T19:12:00+09:00"
+      "dc:date": "2026-12-14T10:50:00+09:00",
+      "dct:valid": "2026-12-14T10:55:00+09:00"
+    },
+    {
+      "@id": "urn:uuid:facc818b-4d8c-4aab-9e27-46d5d4a972ed",
+      "owl:sameAs": "odpt.TrainInformation:TamaMonorail.TamaMonorail",
+      "odpt:railway": "odpt.Railway:TamaMonorail.TamaMonorail",
+      "odpt:operator": "odpt.Operator:TamaMonorail",
+      "odpt:trainInformationText": {
+        "ja": "平常通り運転しております。"
+      },
+      "dc:date": "2026-12-14T10:50:00+09:00",
+      "dct:valid": "2026-12-14T10:55:00+09:00"
     }
   ]
 }
